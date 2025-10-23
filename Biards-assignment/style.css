@@ -1,0 +1,43 @@
+h1{
+    color: rgb(13, 132, 250);
+    text-shadow: 2px 2px 5px black;
+    font-size: 60px;
+    margin-bottom: 10px;
+    text-indent: 14px;
+}
+.A{
+    color: rgb(13, 132, 250);
+    font-family: sans-serif;
+    text-transform: uppercase;
+    text-indent: 15px;
+}
+.B{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500px;
+    text-indent: 15px;
+}
+p>span{
+    color: rgb(0, 145, 255);
+}
+h2{
+    color: rgb(0, 145, 255);
+    text-indent: 15px;
+    margin-bottom: auto;
+}
+.C{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 0;
+    margin-left: 15px;
+}
+
+.D{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    margin-top: 0px;
+    text-indent: 15px;
+}
+.E{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    text-align: right;
+    margin-right: 13px;
+}
